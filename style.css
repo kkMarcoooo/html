@@ -1,0 +1,88 @@
+body {
+    text-align: center;
+    background-color: #242323; 
+    color: white;           
+    font-family: 'Bangers', sans-serif;
+}
+
+h1 {
+    color: aqua;
+    font-family: 'Ultra', serif;
+    font-size: 56px;
+}
+
+h2 {
+    color: salmon;
+}
+
+nav ul {
+    list-style: none; 
+    padding: 0;       
+}
+
+nav li {
+    display: inline; 
+    margin-right: 20px; 
+}
+
+button {
+    background-color: #ff0055; 
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    border-radius: 5px;        
+    cursor: pointer;          
+    width: 30%;               
+}
+
+button:hover {
+    background-color: #cc0044; 
+    transform: scale(1.02);    
+}
+
+nav a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: "Zen Dots", sans-serif;
+}
+
+nav a:hover {
+    color: #df2020;
+}
+
+footer {
+    text-align: center;
+    font-size: 12px;
+    color: #8b949e;
+    margin-top: 40px;
+}
+
+.container-colunas {
+    display: flex;         
+    justify-content: space-between; 
+    gap: 20px;             
+    
+    margin-top: 50px;      
+    margin-bottom: 40px;   
+    
+    max-width: 800px;      
+    margin-left: auto;     
+    margin-right: auto;    
+}
+#habilidades, #missao {
+    flex: 1;               
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0; 
+}
+
+#habilidades ul, #missao ol {
+    padding: 0;
+    margin: 15px 0 0 0; 
+    text-align: left;   
+    list-style-position: inside; 
+}
+
